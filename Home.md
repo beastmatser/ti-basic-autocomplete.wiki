@@ -14,3 +14,7 @@ You tried to open a compiled file, this extension cannot translate this type of 
 ![afbeelding](https://user-images.githubusercontent.com/79206232/157446646-003cc5cf-3d27-4ae1-91cb-9eb7ada9d82d.png)
 
 The Ti Connect app can only open compiled versions of the program, when trying to open the file it does not find the proper format needed for a compiled `TI-BASIC` script. Open your file in Visual Studio Code and copy the text into the TI Connect app. Do not use the same file as where the text is located, the app will overwrite it.
+
+## Which calculators are supported?
+
+Mainly the TI-89 plus CE-T. You can most likely use this extension for other calculators, but syntax may vary, thus some things might not work as intended.
