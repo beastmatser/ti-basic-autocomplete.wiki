@@ -4,7 +4,7 @@ First of all download the extension from the Visual Studio Marketplace.
 
 Some things to take in mind using the extension:
 
-### 1. `This file is not displayed in the editor because it is either binary or uses an unsupported text encoding. Do you want to open it anyway?`
+### 1. This file is not displayed in the editor because it is either binary or uses an unsupported text encoding. Do you want to open it anyway?
 ![afbeelding](https://user-images.githubusercontent.com/79206232/157445381-07c9adb7-0abe-4a5b-b848-4b95010288c2.png)
 
 You tried to open a compiled file, this extension cannot translate this type of text to `TI-BASIC` code, you can open the file in with the TI Connect app and copy the code into your editor.
